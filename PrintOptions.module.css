@@ -1,0 +1,250 @@
+.optionsContainer {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: 16px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.bothSidesRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.optionTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.toggleSwitch {
+  width: 44px;
+  height: 24px;
+  background-color: #CBD5E0;
+  border-radius: 12px;
+  position: relative;
+  transition: background-color 0.2s ease;
+}
+
+.toggleActive {
+  background-color: var(--primary);
+}
+
+.toggleKnob {
+  width: 18px;
+  height: 18px;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  transition: left 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.15);
+}
+
+.toggleActive .toggleKnob {
+  left: 23px;
+}
+
+.sectionBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sectionLabel {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-align: left;
+}
+
+.colorGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.colorCard {
+  padding: 10px 12px;
+  border-radius: var(--border-radius-md);
+  border: 1px solid #CBD5E0;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.cardSelected {
+  border-color: rgba(27, 107, 90, 0.4);
+  background-color: var(--primary-light);
+}
+
+.cardSelected .cardTitle {
+  color: var(--primary-dark);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.optionIcon {
+  width: 22px;
+  height: 22px;
+  flex-shrink: 0;
+}
+
+.cardText {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.cardTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.cardPrice {
+  font-size: 11px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+.orientationRow {
+  display: flex;
+  gap: 12px;
+}
+
+.chipButton {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: var(--border-radius-md);
+  border: 1px solid #CBD5E0;
+  background-color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.chipSelected {
+  border-color: rgba(27, 107, 90, 0.4);
+  background-color: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+.chipIcon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.bindingHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.bindingTitleGroup {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.bindingActiveLabel {
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}
+
+.chevron {
+  font-size: 10px;
+  color: var(--text-secondary);
+  transition: transform 0.2s ease;
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.bindingGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.bindingCard {
+  padding: 10px 6px;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid #E2E8F0;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.bindingSelected {
+  border-color: rgba(27, 107, 90, 0.4);
+  background-color: var(--primary-light);
+}
+
+.bindingSelected .bindingName {
+  color: var(--primary-dark);
+}
+
+.bindingCardInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.bindingName {
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  width: 100%;
+}
+
+.bindingPrice {
+  font-size: 9px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  margin-top: 1px;
+}
+
+.gridIcon {
+  width: 18px;
+  height: 18px;
+  color: var(--text-secondary);
+  flex-shrink: 0;
+}
+
+.bindingSelected .gridIcon {
+  color: var(--primary);
+}

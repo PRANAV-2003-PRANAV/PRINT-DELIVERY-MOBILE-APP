@@ -1,0 +1,112 @@
+:root {
+  --primary: #1B6B5A;
+  --primary-dark: #124C3F;
+  --primary-light: #EBF4F2;
+  --accent: #F5A623;
+  --accent-light: #FEF6E9;
+  --bg-page: #F3F7F6;
+  --bg-card: #FFFFFF;
+  --text-primary: #111B18;
+  --text-secondary: #586B66;
+  --text-muted: #8FA39E;
+  --border-color: #E6EEEC;
+  --border-radius-sm: 8px;
+  --border-radius-md: 12px;
+  --border-radius-lg: 16px;
+  --shadow-sm: 0 2px 4px rgba(27, 107, 90, 0.04);
+  --shadow-md: 0 4px 12px rgba(27, 107, 90, 0.08);
+  --shadow-lg: 0 8px 24px rgba(27, 107, 90, 0.12);
+  --font-family: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: #0E2923; /* Dark green outer background for desktop */
+  color: var(--text-primary);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: hidden;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--text-muted);
+  border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-secondary);
+}
+
+/* Phone Container Frame for Desktop */
+.app-viewport-wrapper {
+  width: 100%;
+  max-width: 375px;
+  height: 100vh;
+  background-color: var(--bg-page);
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow-y: auto;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+}
+
+@media (min-width: 480px) {
+  .app-viewport-wrapper {
+    height: 812px; /* Fixed height for mobile device simulation on desktop */
+    border-radius: 36px;
+    border: 8px solid #2d3748; /* Simulated bezel */
+    overflow: hidden; /* Hide scrollbars of the container */
+    display: flex;
+    flex-direction: column;
+  }
+
+  .app-viewport-content {
+    flex: 1;
+    overflow-y: auto;
+    width: 100%;
+    position: relative;
+    background-color: var(--bg-page);
+  }
+}
+
+@media (max-width: 479px) {
+  .app-viewport-wrapper {
+    height: 100vh;
+    max-width: 100vw;
+  }
+  .app-viewport-content {
+    flex: 1;
+    width: 100%;
+    height: 100%;
+    overflow-y: auto;
+    background-color: var(--bg-page);
+  }
+}
+
+button {
+  font-family: var(--font-family);
+  border: none;
+  background: none;
+  cursor: pointer;
+  outline: none;
+}
+
+input, textarea {
+  font-family: var(--font-family);
+  outline: none;
+}

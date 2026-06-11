@@ -1,0 +1,345 @@
+.container {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: 16px;
+  margin-bottom: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.heading {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.addFileButton {
+  background-color: #2EB297;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  box-shadow: 0 2px 6px rgba(46, 178, 151, 0.2);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.addFileButton:hover {
+  background-color: #249981;
+  transform: translateY(-0.5px);
+}
+
+.plusSymbol {
+  font-size: 13px;
+  font-weight: 800;
+}
+
+/* Empty State Styles */
+.emptyContainer {
+  background-color: #F8FAFA;
+  border: 2px dashed #CBD5E0;
+  border-radius: var(--border-radius-md);
+  padding: 30px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.emptyContainer:hover {
+  background-color: #F0F4F4;
+  border-color: var(--primary);
+}
+
+.uploadIconCircle {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: rgba(27, 107, 90, 0.08);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 12px;
+}
+
+.emptyTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.emptySubtitle {
+  font-size: 11px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Carousel Container */
+.carouselContainer {
+  position: relative;
+  background-color: #F8FAFA;
+  border-radius: var(--border-radius-md);
+  padding: 20px 0 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.carouselTrack {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.pageItem {
+  background-color: #FFFFFF;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  flex-shrink: 0;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.pageCenter {
+  width: 70px;
+  height: 90px;
+  border: 1.5px dashed var(--text-muted);
+  position: relative;
+  z-index: 2;
+}
+
+.pageSide {
+  width: 45px;
+  height: 65px;
+  border: 1px solid var(--border-color);
+  opacity: 0.3;
+  transform: scale(0.9);
+  position: relative;
+  z-index: 1;
+}
+
+.clickablePage {
+  cursor: pointer;
+}
+
+.clickablePage:hover {
+  opacity: 0.6;
+}
+
+.pageInvisible {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.pageLines {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 8px 6px;
+  height: 100%;
+}
+
+.line {
+  height: 3px;
+  background-color: #E2E8F0;
+  border-radius: 2px;
+}
+
+.line:nth-child(even) {
+  width: 80%;
+}
+
+.lineDoc {
+  background-color: #3182CE;
+}
+
+.imagePageGraphic {
+  width: 100%;
+  height: 100%;
+  padding: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.pdfTag {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #E53E3E;
+  color: #FFFFFF;
+  font-size: 8px;
+  font-weight: 800;
+  padding: 1px 4px;
+  border-radius: 2px;
+  letter-spacing: 0.5px;
+}
+
+.docTag {
+  background-color: #3182CE;
+}
+
+.imageTag {
+  background-color: #ECC94B;
+}
+
+.deleteButton {
+  position: absolute;
+  top: -8px;
+  right: -8px;
+  background-color: #FFFFFF;
+  color: #E53E3E;
+  border: 1px solid #FED7D7;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+  z-index: 5;
+}
+
+.deleteButton:hover {
+  transform: scale(1.1);
+}
+
+.nextArrowButton {
+  position: absolute;
+  right: 12px;
+  top: 40%;
+  background-color: #FFFFFF;
+  color: #3182CE;
+  border: 1px solid var(--border-color);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+  z-index: 5;
+}
+
+.nextArrowButton:hover {
+  background-color: #F8FAFA;
+  transform: scale(1.05);
+}
+
+.carouselDots {
+  display: flex;
+  gap: 4px;
+  margin-top: 12px;
+}
+
+.dot {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background-color: #D1DEDC;
+  transition: all 0.2s ease;
+}
+
+.dotActive {
+  background-color: var(--primary);
+  width: 10px;
+  border-radius: 3px;
+}
+
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid var(--border-color);
+}
+
+.fileDetails {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.fileName {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: -0.1px;
+}
+
+.fileMeta {
+  font-size: 11px;
+  color: var(--text-secondary);
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.counterSection {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.counterBox {
+  display: flex;
+  align-items: center;
+  border: 1px solid #CBD5E0;
+  border-radius: 16px;
+  padding: 2px 6px;
+  background-color: #FFFFFF;
+}
+
+.counterBtn {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background-color 0.2s ease;
+}
+
+.counterBtn:hover:not(:disabled) {
+  background-color: var(--bg-page);
+}
+
+.counterBtn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.counterVal {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+  min-width: 16px;
+  text-align: center;
+}
+
+.counterLabel {
+  font-size: 12px;
+  color: var(--text-secondary);
+  font-weight: 600;
+}

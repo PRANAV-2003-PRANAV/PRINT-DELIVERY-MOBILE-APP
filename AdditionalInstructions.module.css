@@ -1,0 +1,40 @@
+.container {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: 16px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-sm);
+}
+
+.heading {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-align: left;
+}
+
+.textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: var(--border-radius-md);
+  border: 1px solid #CBD5E0;
+  background-color: #FFFFFF;
+  font-size: 13px;
+  color: var(--text-primary);
+  resize: none;
+  line-height: 1.4;
+  transition: border-color 0.2s ease;
+}
+
+.textarea:focus {
+  border-color: rgba(27, 107, 90, 0.4);
+}
+
+.textarea::placeholder {
+  color: var(--text-muted);
+  opacity: 0.8;
+}

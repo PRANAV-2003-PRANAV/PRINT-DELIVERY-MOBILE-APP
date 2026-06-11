@@ -1,0 +1,148 @@
+.container {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  padding: 16px;
+  margin-bottom: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: var(--shadow-sm);
+}
+
+.heading {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+  text-align: left;
+}
+
+.tabsWrapper {
+  display: flex;
+  background-color: #F8FAFA;
+  border-radius: 24px;
+  padding: 4px;
+  border: 1px solid #E2E8F0;
+  gap: 4px;
+}
+
+.tabBtn {
+  flex: 1;
+  padding: 8px 12px;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  transition: all 0.2s ease;
+}
+
+.tabBtnActiveNow {
+  background-color: #FFFFFF;
+  color: var(--text-primary);
+  box-shadow: var(--shadow-sm);
+}
+
+.tabBtnActiveLater {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  box-shadow: 0 4px 10px rgba(27, 107, 90, 0.25);
+}
+
+.tabIcon {
+  flex-shrink: 0;
+}
+
+.tabBtnActiveNow .tabIcon {
+  color: var(--primary);
+}
+
+.schedulerPanel {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 4px;
+  animation: slideDown 0.2s ease-out;
+}
+
+.dateChipsRow {
+  display: flex;
+  gap: 8px;
+}
+
+.dateChip {
+  flex: 1;
+  padding: 8px 4px;
+  border-radius: var(--border-radius-md);
+  border: 1px solid #CBD5E0;
+  background-color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.dateChipSelected {
+  border-color: rgba(27, 107, 90, 0.4);
+  background-color: var(--primary-light);
+}
+
+.dateChipSelected .chipDay {
+  color: var(--primary-dark);
+}
+
+.dateChipSelected .chipDateVal {
+  color: var(--primary-dark);
+}
+
+.chipDay {
+  font-size: 10px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.chipDateVal {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-top: 1px;
+}
+
+.timeChipsRow {
+  display: flex;
+  gap: 8px;
+}
+
+.timeChip {
+  flex: 1;
+  padding: 8px 4px;
+  border-radius: var(--border-radius-md);
+  border: 1px solid #CBD5E0;
+  background-color: #FFFFFF;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--text-secondary);
+  text-align: center;
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+  white-space: nowrap;
+}
+
+.timeChipSelected {
+  border-color: rgba(27, 107, 90, 0.4);
+  background-color: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

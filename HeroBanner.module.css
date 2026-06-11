@@ -1,0 +1,200 @@
+.heroContainer {
+  background: linear-gradient(145deg, #104C40 0%, #1B6B5A 60%, #2EB297 100%);
+  padding: 24px 20px;
+  height: 210px;
+  border-radius: 0 0 24px 24px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  margin-bottom: 20px;
+}
+
+.tagline {
+  font-size: 26px;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: -0.5px;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+  text-align: left;
+  z-index: 2;
+  position: relative;
+}
+
+.accentText {
+  color: var(--accent);
+}
+
+.badgesWrapper {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hangingBadge {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.string {
+  width: 1px;
+  height: 40px;
+  background-color: rgba(255, 255, 255, 0.4);
+}
+
+.badgeContent {
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 8px;
+  padding: 4px 8px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  animation: float 4s ease-in-out infinite alternate;
+  transition: background-color 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.clickable {
+  cursor: pointer;
+  pointer-events: auto;
+}
+
+.clickable:hover .badgeContent {
+  background-color: rgba(255, 255, 255, 0.25);
+  border-color: rgba(255, 255, 255, 0.5);
+  transform: scale(1.05);
+}
+
+.iconCircle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+  width: 22px;
+  height: 22px;
+  overflow: hidden;
+}
+
+.badgeText {
+  color: #FFF6E0;
+  font-size: 11px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+/* Individual badge positions */
+.badgeLeft {
+  top: 0;
+  left: 20px;
+}
+.badgeLeft .string {
+  height: 70px;
+}
+.badgeLeft .badgeContent {
+  animation-delay: 0s;
+}
+
+.badgeRight {
+  top: 0;
+  right: 80px;
+}
+.badgeRight .string {
+  height: 85px;
+}
+.badgeRight .badgeContent {
+  animation-delay: 0.8s;
+}
+
+.badgeBottom {
+  top: 0;
+  left: 60px;
+}
+.badgeBottom .string {
+  height: 125px;
+}
+.badgeBottom .badgeContent {
+  animation-delay: 0.4s;
+}
+
+/* Circular brand badge on the right */
+.circularBadge {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  width: 80px;
+  height: 80px;
+  z-index: 3;
+}
+
+.circularBadge.clickable {
+  cursor: pointer;
+}
+
+.circularBadge.clickable:hover .riderContainer {
+  background-color: rgba(255, 255, 255, 0.22);
+  transform: scale(1.06);
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.circularText {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.curvedTextContent {
+  fill: #FFF6E0;
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+}
+
+.riderContainer {
+  position: absolute;
+  top: 15%;
+  left: 15%;
+  width: 70%;
+  height: 70%;
+  background-color: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(2px);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 50%;
+  padding: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) rotate(-1deg);
+  }
+  100% {
+    transform: translateY(4px) rotate(1deg);
+  }
+}
+
+.heroBackgroundShape {
+  position: absolute;
+  right: -25px;
+  bottom: -25px;
+  width: 140px;
+  height: 140px;
+  opacity: 0.18;
+  pointer-events: none;
+  z-index: 1;
+  transform: rotate(-12deg);
+}

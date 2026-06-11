@@ -1,0 +1,362 @@
+.navbar {
+  background-color: var(--primary);
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #FFFFFF;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  position: relative;
+}
+
+.locationContainer {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  cursor: pointer;
+  position: relative;
+  user-select: none;
+  padding: 4px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.locationContainer:hover {
+  background-color: rgba(255, 255, 255, 0.08);
+}
+
+.pinIcon {
+  margin-top: 3px;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.textContainer {
+  display: flex;
+  flex-direction: column;
+}
+
+.labelRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.locationLabel {
+  font-size: 13px;
+  font-weight: 500;
+  opacity: 0.95;
+  letter-spacing: 0.2px;
+}
+
+.chevronIcon {
+  opacity: 0.8;
+  transition: transform 0.2s ease;
+}
+
+.cityName {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  margin-top: 1px;
+  text-align: left;
+}
+
+/* Location Dropdown Menu */
+.dropdownMenu {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-md);
+  box-shadow: var(--shadow-lg);
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  min-width: 140px;
+  z-index: 50;
+  animation: slideDown 0.2s ease-out;
+}
+
+.dropdownItem {
+  padding: 8px 12px;
+  border-radius: var(--border-radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-primary);
+  text-align: left;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.dropdownItem:hover {
+  background-color: var(--bg-page);
+  color: var(--primary);
+}
+
+.dropdownItemActive {
+  background-color: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+.actionsContainer {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.bellWrapper {
+  position: relative;
+}
+
+.bellButton {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.1);
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.bellButton:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  transform: scale(1.05);
+}
+
+.bellBadge {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  width: 6px;
+  height: 6px;
+  background-color: #E53E3E;
+  border-radius: 50%;
+  border: 1px solid var(--primary);
+}
+
+/* Notifications Panel */
+.notificationsPanel {
+  position: absolute;
+  top: 45px;
+  right: -40px;
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-lg);
+  width: 260px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  z-index: 50;
+  animation: slideDown 0.2s ease-out;
+}
+
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.panelHeader h4 {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.clearBtn {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--primary);
+  transition: opacity 0.2s ease;
+}
+
+.clearBtn:hover {
+  opacity: 0.8;
+}
+
+.panelList {
+  display: flex;
+  flex-direction: column;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.notiItem {
+  padding: 12px 14px;
+  border-bottom: 1px solid #F3F7F6;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: left;
+}
+
+.notiItem:last-child {
+  border-bottom: none;
+}
+
+.notiUnread {
+  background-color: var(--primary-light);
+}
+
+.notiText {
+  font-size: 11px;
+  color: var(--text-primary);
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.notiTime {
+  font-size: 9px;
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+
+/* Profile Card */
+.avatarRefWrapper {
+  position: relative;
+}
+
+.avatarWrapper {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #FFFFFF;
+  border: 1.5px solid rgba(255, 255, 255, 0.8);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: var(--shadow-sm);
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.avatarWrapper:hover {
+  transform: scale(1.05);
+}
+
+.avatarImg {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+.profileCard {
+  position: absolute;
+  top: 45px;
+  right: 0;
+  background-color: #FFFFFF;
+  border: 1px solid var(--border-color);
+  border-radius: var(--border-radius-lg);
+  box-shadow: var(--shadow-lg);
+  width: 220px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 50;
+  animation: slideDown 0.2s ease-out;
+}
+
+.profileHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  text-align: left;
+}
+
+.profileAvatarLarge {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: var(--primary-light);
+  border: 1.5px solid var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profileAvatarLarge img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+}
+
+.profileName {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.profileTag {
+  font-size: 10px;
+  color: var(--text-secondary);
+  font-weight: 500;
+  display: block;
+}
+
+.profileStats {
+  display: flex;
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+  padding: 8px 0;
+}
+
+.statItem {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.statVal {
+  font-size: 14px;
+  font-weight: 800;
+  color: var(--primary-dark);
+}
+
+.statLabel {
+  font-size: 9px;
+  color: var(--text-secondary);
+  font-weight: 600;
+  margin-top: 2px;
+}
+
+.profileActions {
+  display: flex;
+  gap: 8px;
+}
+
+.profileBtn {
+  flex: 1;
+  padding: 6px 0;
+  border-radius: var(--border-radius-sm);
+  border: 1px solid var(--primary);
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--primary);
+  text-align: center;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.profileBtn:hover {
+  background-color: var(--primary);
+  color: #FFFFFF;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
